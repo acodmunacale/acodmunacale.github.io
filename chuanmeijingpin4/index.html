@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>传媒精品4_传媒精品4制作_传媒精品4案例</title>
+<meta name="description" content="传媒精品4聚焦高品质影像与内容制作，提供传媒精品4策划、拍摄、剪辑与传播全流程服务，用专业团队与精选案例打造有影响力的品牌内容。">
+<meta name="keywords" content="传媒精品4,传媒精品4制作,传媒精品4案例,影像制作,品牌传播">
+<meta property="og:title" content="传媒精品4_传媒精品4制作_传媒精品4案例">
+<meta property="og:description" content="传媒精品4聚焦高品质影像与内容制作，提供策划、拍摄、剪辑与传播全流程服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4b6e;
+  --brand-2:#2f7fa3;
+  --brand-3:#e8f2f7;
+  --accent:#d97a3a;
+  --accent-soft:#fbeadd;
+  --ink:#1b2733;
+  --muted:#5b6b7a;
+  --line:#d7e3ec;
+  --bg:#f3f7fa;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,39,51,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.container{width:92%;max-width:var(--max);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.02em;font-size:clamp(1.05rem,1.6vw,1.35rem);color:var(--brand)}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;flex:none}
+.nav-wrap{display:flex;align-items:center;gap:.4rem}
+.nav{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{display:block;padding:.5rem .8rem;border-radius:9px;color:var(--muted);font-size:.94rem;transition:.2s}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);background:var(--brand-3);outline:none}
+.nav-toggle{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:#fff;place-items:center}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.hero{
+  position:relative;
+  background:linear-gradient(120deg,#16384f 0%,#1f4b6e 45%,#2f7fa3 100%);
+  color:#fff;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(217,122,58,.35),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:clamp(2.5rem,6vw,4.5rem) 0}
+.eyebrow{display:inline-block;padding:.3rem .8rem;border-radius:999px;background:rgba(255,255,255,.16);font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.7rem,4vw,2.9rem);line-height:1.3;margin:0 0 1rem;font-weight:800}
+.hero p{margin:0 0 1.6rem;color:rgba(255,255,255,.86);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.75rem 1.4rem;border-radius:11px;font-weight:700;transition:.2s;border:1px solid transparent}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c2662b;transform:translateY(-2px);outline:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22);outline:none}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.2)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;max-width:30rem}
+.hero-stats div{background:rgba(255,255,255,.1);border-radius:12px;padding:.8rem .9rem}
+.hero-stats strong{display:block;font-size:1.4rem;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.78)}
+section{padding:clamp(2.6rem,5vw,4.5rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head .kicker{color:var(--accent);font-weight:700;letter-spacing:.08em;font-size:.85rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,2rem);margin:.3rem 0 .6rem;line-height:1.35}
+.section-head p{margin:0;color:var(--muted)}
+.grid{display:grid;gap:1.4rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem;box-shadow:0 4px 16px rgba(27,39,51,.05);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd5e4}
+.card h3{margin:.2rem 0 .6rem;font-size:1.08rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.icon-badge{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--brand-3);color:var(--brand);font-weight:800;margin-bottom:.9rem}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature h2{font-size:clamp(1.3rem,2.4vw,1.9rem);margin:.2rem 0 .8rem}
+.feature p{color:var(--muted)}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink);font-size:.96rem}
+.checklist li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800}
+.svc-card{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.svc-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.svc-body{padding:1.2rem 1.3rem 1.4rem}
+.svc-body h3{margin:0 0 .5rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.9rem}
+.tag{font-size:.78rem;padding:.2rem .65rem;border-radius:999px;background:var(--brand-3);color:var(--brand)}
+.case-toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.88rem;color:var(--muted);transition:.2s}
+.chip:hover,.chip:focus-visible{border-color:var(--brand-2);color:var(--brand);outline:none}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;background:#fff;min-width:220px}
+.search-box input{border:none;outline:none;width:100%;font:inherit;font-size:.9rem;background:transparent;color:var(--ink)}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+.case-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:1rem;font-size:.85rem;color:var(--muted)}
+.like-btn{display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .75rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.82rem;color:var(--muted);transition:.2s}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b35d22}
+.persona-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.persona{background:#fff;border-radius:var(--radius);padding:1.2rem;text-align:center;border:1px solid var(--line);transition:.25s}
+.persona:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.persona img{width:78px;height:78px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid var(--brand-3)}
+.persona strong{display:block}
+.persona span{font-size:.85rem;color:var(--muted)}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;padding:1rem 1.2rem;font-weight:700;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem}
+.faq-q:hover,.faq-q:focus-visible{background:var(--brand-3);outline:none}
+.faq-q .plus{color:var(--accent);font-weight:800;transition:transform .25s;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:260px;padding:0 1.2rem 1.1rem}
+.news-list{display:grid;gap:1rem}
+.news-item{display:grid;grid-template-columns:120px 1fr;gap:1.2rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;transition:.25s}
+.news-item:hover{border-color:#bcd5e4;box-shadow:var(--shadow)}
+.news-item time{font-size:.85rem;color:var(--accent);font-weight:700}
+.news-item h3{margin:.2rem 0 .4rem;font-size:1.02rem}
+.news-item p{margin:0;color:var(--muted);font-size:.92rem}
+.cta-band{
+  background:linear-gradient(135deg,#1f4b6e,#2f7fa3);
+  color:#fff;border-radius:22px;padding:clamp(2rem,4vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.5vw,1.9rem)}
+.cta-band p{margin:0 0 1.2rem;color:rgba(255,255,255,.86)}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;font-size:1.1rem;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--accent)}
+.site-footer{background:#132a3c;color:rgba(255,255,255,.78);padding:3rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.footer-grid h3{color:#fff;font-size:1rem;margin:0 0 1rem}
+.footer-grid ul{list-style:none;padding:0;margin:0}
+.footer-grid li{margin-bottom:.5rem;font-size:.92rem}
+.footer-grid a:hover{color:#fff;text-decoration:underline}
+.footer-brand p{font-size:.92rem;max-width:26em}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.2rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .persona-grid{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;padding:.6rem 4%;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{position:relative}
+  .g-3,.g-2,.feature,.persona-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .news-item{grid-template-columns:1fr;gap:.5rem}
+  .case-toolbar{flex-direction:column;align-items:stretch}
+  .search-box{min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="传媒精品4 首页">
+      <span class="logo-mark" aria-hidden="true">传4</span>
+      <span>传媒精品4</span>
+    </a>
+    <div class="nav-wrap">
+      <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span aria-hidden="true"></span>
+      </button>
+      <nav aria-label="主导航">
+        <ul class="nav" id="mainNav">
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#services">精品服务</a></li>
+          <li><a href="#cases">案例精选</a></li>
+          <li><a href="#team">主创团队</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">品牌影像 · 内容制作 · 全案传播</span>
+        <h1 id="heroTitle">传媒精品4：以专业影像与内容制作，放大品牌影响力</h1>
+        <p>传媒精品4是一支专注高品质内容生产的创作团队。从前期策略、剧本策划到拍摄执行、后期剪辑与多平台分发，我们围绕每一次传播目标打磨作品，让内容既有质感，也有效果。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看精品案例</a>
+          <a class="btn btn-ghost" href="#contact">预约方案沟通</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>680+</strong><span>落地项目</span></div>
+          <div><strong>46</strong><span>合作品牌</span></div>
+          <div><strong>9年</strong><span>创作经验</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1000&q=70" alt="传媒精品4摄制团队在片场使用专业摄影机进行画面拍摄" width="1000" height="700" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">ABOUT</span>
+        <h2 id="aboutTitle">关于传媒精品4：把每一次交付当作作品</h2>
+        <p>我们相信，好的传播内容并不靠堆砌，而来自清晰的策略、克制的审美与稳定的执行。传媒精品4用工业化的制作流程保障品质，用创作心态打磨细节。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">01</div>
+          <h3>策略先行</h3>
+          <p>每个项目启动前，团队会与品牌方共同梳理传播目标、受众画像与内容重点，避免"为拍而拍"，让成片服务于真实的业务场景与沟通任务。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">02</div>
+          <h3>制作可控</h3>
+          <p>从导演分镜到器材清单、从拍摄日程到后期节点，传媒精品4以透明的进度表与责任人机制管理项目，让客户在关键节点随时掌握进展。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">03</div>
+          <h3>传播有据</h3>
+          <p>成片交付不是终点。我们提供多版本剪辑与平台适配建议，配合上线节奏与数据复盘，帮助内容在不同渠道获得更稳定的播放与互动表现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="methodTitle">
+    <div class="container">
+      <div class="feature">
+        <div>
+          <span class="kicker" style="color:var(--accent);font-weight:700;letter-spacing:.08em;font-size:.85rem">METHOD</span>
+          <h2 id="methodTitle">传媒精品4的内容制作方法论</h2>
+          <p>我们以"目标—剧本—画面—声音—节奏—分发"六个环节串联制作流程，每一步都对应可检查的交付物。方法论并不复杂，难点在于每个环节都不将就。</p>
+          <ul class="checklist">
+            <li>目标对齐：明确内容要解决的沟通问题与衡量指标</li>
+            <li>剧本打磨：从访谈、脚本到分镜，反复推敲信息顺序</li>
+            <li>画面质感：灯光、构图与色彩统一，形成可识别的视觉语言</li>
+            <li>声音设计：配乐、同期声与旁白协同，提升叙事层次</li>
+            <li>剪辑节奏：依据平台习惯生成横屏、竖屏与短版内容</li>
+            <li>分发复盘：上线后跟踪数据，形成下一轮内容优化依据</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="传媒精品4后期剪辑工作室中剪辑师正在调整时间线画面" width="900" height="620" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">SERVICES</span>
+        <h2 id="servicesTitle">传媒精品4的核心服务</h2>
+        <p>覆盖品牌宣传片、产品短视频、活动纪实、纪录片与创意广告等常见需求，支持单项目合作与全年内容托管。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card svc-card">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="摄影机特写，体现传媒精品4企业宣传片拍摄的专业设备" width="800" height="500" loading="lazy">
+          <div class="svc-body">
+            <h3>品牌宣传片</h3>
+            <p>适合企业形象、周年活动与招商场景。以真实人物与场景讲述品牌故事，兼具信息量与情绪感染力。</p>
+            <div class="tags"><span class="tag">策略策划</span><span class="tag">实景拍摄</span><span class="tag">多版本输出</span></div>
+          </div>
+        </article>
+        <article class="card svc-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="传媒精品4产品短视频拍摄中模特与产品同框的画面" width="800" height="500" loading="lazy">
+          <div class="svc-body">
+            <h3>产品短视频</h3>
+            <p>围绕产品卖点与使用场景设计节奏紧凑的短视频，适配电商详情页、信息流与社交平台投放。</p>
+            <div class="tags"><span class="tag">卖点提炼</span><span class="tag">棚拍</span><span class="tag">竖屏适配</span></div>
+          </div>
+        </article>
+        <article class="card svc-card">
+          <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=800&q=70" alt="传媒精品4活动纪实团队在发布会现场记录舞台画面" width="800" height="500" loading="lazy">
+          <div class="svc-body">
+            <h3>活动纪实与直播</h3>
+            <p>为发布会、论坛与展会提供多机位记录、快剪与直播支持，保证关键环节不被遗漏。</p>
+            <div class="tags"><span class="tag">多机位</span><span class="tag">快剪</span><span class="tag">直播推流</span></div>
+          </div>
+        </article>
+        <article class="card svc-card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="传媒精品4纪录片拍摄现场的自然光与人物访谈画面" width="800" height="500" loading="lazy">
+          <div class="svc-body">
+            <h3>纪实与人物访谈</h3>
+            <p>通过深度访谈与跟拍记录真实状态，适合文化建设、匠人故事与年度回顾类内容。</p>
+            <div class="tags"><span class="tag">深度访谈</span><span class="tag">跟拍</span><span class="tag">资料整理</span></div>
+          </div>
+        </article>
+        <article class="card svc-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="传媒精品4航拍与灯光设备构成的创意广告拍摄现场" width="800" height="500" loading="lazy">
+          <div class="svc-body">
+            <h3>创意广告</h3>
+            <p>从创意提案到成片落地，强调画面风格与记忆点的统一，帮助品牌在密集信息中被记住。</p>
+            <div class="tags"><span class="tag">创意提案</span><span class="tag">美术置景</span><span class="tag">特效包装</span></div>
+          </div>
+        </article>
+        <article class="card svc-card">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70" alt="传媒精品4内容运营团队围绕年度传播计划进行讨论" width="800" height="500" loading="lazy">
+          <div class="svc-body">
+            <h3>年度内容托管</h3>
+            <p>按季度与月度规划内容排期，稳定输出短视频与图文素材，减少品牌内容断档的风险。</p>
+            <div class="tags"><span class="tag">排期规划</span><span class="tag">素材库</span><span class="tag">数据复盘</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">WORKS</span>
+        <h2 id="casesTitle">传媒精品4案例精选</h2>
+        <p>以下为传媒精品4近期代表性案例，可按类型或关键词筛选查看。点击"赞"可表达你的偏好，用于团队后续内容的方向参考。</p>
+      </div>
+
+      <div class="case-toolbar">
+        <div class="filters" role="group" aria-label="案例类型筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="brand">品牌宣传片</button>
+          <button class="chip" data-filter="product">产品短视频</button>
+          <button class="chip" data-filter="event">活动纪实</button>
+          <button class="chip" data-filter="doc">纪录片</button>
+        </div>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label class="skip" for="caseSearch">搜索案例</label>
+          <input id="caseSearch" type="search" placeholder="输入关键词，如 品牌、访谈、节庆">
+        </div>
+      </div>
+
+      <div class="grid g-3" id="caseGrid">
+        <article class="card svc-card" data-cat="brand" data-keywords="品牌 城市 形象 宣传片">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="城市天际线航拍，传媒精品4为区域品牌打造的宣传片镜头" width="800" height="500" loading="lazy">
+          <div class="svc-body">
+            <h3>《向海而生》城市品牌宣传片</h3>
+            <p>以三位本地从业者的日常切入，呈现一座滨海城市的产业活力与生活温度，成片在招商推介会现场反复播放。</p>
+            <div class="case-meta">
+              <span>品牌宣传片 · 4分20秒</span>
+              <button class="like-btn" data-likes="128">👍 <span>128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card svc-card" data-cat="product" data-keywords="产品 短视频 家电 卖点">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=70" alt="厨房场景中智能家电产品使用画面，传媒精品4产品短视频案例" width="800" height="500" loading="lazy">
+          <div class="svc-body">
+            <h3>智能厨电系列短视频</h3>
+            <p>拆解三款核心卖点，用12条竖版短视频覆盖不同使用场景，帮助产品详情页停留时长明显提升。</p>
+            <div class="case-meta">
+              <span>产品短视频 · 12条</span>
+              <button class="like-btn" data-likes="96">👍 <span>96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card svc-card" data-cat="event" data-keywords="活动 发布会 纪实 快剪">
+          <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=70" alt="发布会舞台灯光与观众席，传媒精品4活动纪实拍摄案例" width="800" height="500" loading="lazy">
+          <div class="svc-body">
+            <h3>年度新品发布会纪实</h3>
+            <p>四机位记录主论坛与分论坛，当天完成3分钟快剪，满足媒体与社交平台的即时发布需求。</p>
+            <div class="case-meta">
+              <span>活动纪实 · 当日快剪</span>
+              <button class="like-btn" data-likes="142">👍 <span>142</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card svc-card" data-cat="doc" data-keywords="纪录片 匠人 访谈 手工艺">
+          <img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=800&q=70" alt="手工艺人在工作台前专注制作，传媒精品4纪录片访谈画面" width="800" height="500" loading="lazy">
+          <div class="svc-body">
+            <h3>《守物者》匠人纪录片</h3>
+            <p>历时两月跟拍三位手工艺人，通过大量同期声与细节特写，呈现传统技艺在当下的延续方式。</p>
+            <div class="case-meta">
+              <span>纪录片 · 18分钟</span>
+              <button class="like-btn" data-likes="213">👍 <span>213</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card svc-card" data-cat="brand" data-keywords="品牌 节庆 温情 故事">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="节日灯饰与人群，传媒精品4节庆主题品牌短片场景" width="800" height="500" loading="lazy">
+          <div class="svc-body">
+            <h3>节庆主题品牌短片</h3>
+            <p>围绕团圆与陪伴展开叙事，用轻量场景与小人物视角承载品牌情感价值，上线后转发率表现突出。</p>
+            <div class="case-meta">
+              <span>品牌短片 · 90秒</span>
+              <button class="like-btn" data-likes="88">👍 <span>88</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card svc-card" data-cat="product" data-keywords="产品 食品 棚拍 质感">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="食品棚拍布光下的饮品与餐点，传媒精品4产品短视频案例" width="800" height="500" loading="lazy">
+          <div class="svc-body">
+            <h3>食品品牌棚拍短视频</h3>
+            <p>以高质感布光与慢速镜头突出食材纹理，配合简洁字幕说明制作工艺与产地信息。</p>
+            <div class="case-meta">
+              <span>产品短视频 · 6条</span>
+              <button class="like-btn" data-likes="77">👍 <span>77</span></button>
+            </div>
+          </div>
+        </article>
+        <div class="empty-note" id="emptyNote">没有找到匹配的案例，试试"品牌""访谈"或"产品"等关键词。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" aria-labelledby="teamTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">TEAM</span>
+        <h2 id="teamTitle">主创团队</h2>
+        <p>传媒精品4由导演、制片、摄影、剪辑与策划组成常设团队，核心成员均具备多年商业内容制作经验。</p>
+      </div>
+      <div class="persona-grid">
+        <article class="persona">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=70" alt="传媒精品4导演林知远工作照" width="200" height="200" loading="lazy">
+          <strong>林知远</strong>
+          <span>导演 · 创意统筹</span>
+        </article>
+        <article class="persona">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=70" alt="传媒精品4制片人苏婉清工作照" width="200" height="200" loading="lazy">
+          <strong>苏婉清</strong>
+          <span>制片人 · 项目统筹</span>
+        </article>
+        <article class="persona">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="传媒精品4摄影指导陈砚秋工作照" width="200" height="200" loading="lazy">
+          <strong>陈砚秋</strong>
+          <span>摄影指导 · 灯光设计</span>
+        </article>
+        <article class="persona">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=70" alt="传媒精品4剪辑指导周予安工作照" width="200" height="200" loading="lazy">
+          <strong>周予安</strong>
+          <span>剪辑指导 · 声音设计</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">INSIGHTS</span>
+        <h2 id="newsTitle">行业资讯与制作笔记</h2>
+        <p>来自传媒精品4项目现场的观察与经验记录，帮助品牌方更清晰地规划内容预算与制作节奏。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-11-28">2026.11.28</time>
+          <div>
+            <h3>品牌宣传片，为什么越来越多先从人物访谈切入</h3>
+            <p>相比于口号式解说，真实人物的表达更容易建立信任。我们在多个项目中验证：一段有细节的访谈，往往比十句形容词更能说明品牌的做事方式。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-14">2026.11.14</time>
+          <div>
+            <h3>竖屏内容不是横屏裁切，而是重新设计信息节奏</h3>
+            <p>传媒精品4在交付竖版内容时，会重新安排镜头顺序与字幕位置。小屏观看的注意力窗口更短，开头的三秒必须直接给出价值点。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026.10.30</time>
+          <div>
+            <h3>年度内容托管：如何避免素材断档与风格漂移</h3>
+            <p>稳定的视觉规范与素材标签体系，是长期内容运营的基础。我们建议品牌在上半年确定视觉基调，下半年专注在选题广度上做拓展。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-12">2026.10.12</time>
+          <div>
+            <h3>拍摄预算分配：前期策划投入往往决定成片上限</h3>
+            <p>许多项目低估了前期沟通与脚本打磨的时间成本。传媒精品4的实际经验是，策划阶段多投入一周，执行阶段就能少返工一次。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于传媒精品4的服务流程、周期与交付方式，这里整理了一些高频疑问。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">合作流程大致是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常分为需求沟通、方案与报价确认、脚本与分镜、拍摄执行、后期制作与修改、成片交付六个阶段。每个阶段都有明确的确认节点，客户可在节点上提出调整意见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个宣传片项目需要多长时间？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规企业宣传片从启动到交付约四至六周，其中策划与脚本约一周，拍摄一到两天，后期与修改约两到三周。若涉及多城市拍摄或复杂特效，周期会相应延长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以提供竖版与短版内容吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。传媒精品4在项目初期就会确认分发平台，按需规划横版、竖版与15秒、30秒等不同长度的版本，避免后期简单裁切造成画面信息损失。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">后期修改次数如何计算？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>报价通常包含两轮结构性修改与若干细节调整。我们会在粗剪阶段与客户充分对齐方向，尽量减少后期大改，保证整体进度与成片质量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否提供素材归档与版权说明？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>项目完成后，我们会整理成片、工程文件与授权清单交付客户。所用音乐、字体与素材的授权范围会在合同中逐项说明，便于品牌方后续合规使用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">和传媒精品4聊聊你的下一个内容计划</h2>
+          <p>无论是单支宣传片，还是全年内容排期，我们都可以先做一次免费的需求梳理，给出可行的时间与预算建议。你也可以复制本页链接分享给团队同事。</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="mailto:hello@chuanmeijingpin4.example">发送合作邮件</a>
+            <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+          </div>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=70" alt="传媒精品4团队与客户在会议室沟通内容方案的场景" style="border-radius:16px" width="700" height="460" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>传媒精品4</h3>
+        <p>专注品牌影像与内容制作的创作团队，提供策划、拍摄、后期与传播支持，让每一次表达都更清晰有力。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#services">精品服务</a></li>
+          <li><a href="#cases">案例精选</a></li>
+          <li><a href="#team">主创团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容支持</h3>
+        <ul>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>邮箱：hello@chuanmeijingpin4.example</li>
+          <li>工作时间：周一至周五 9:30–18:30</li>
+          <li>服务范围：品牌影像 · 短视频 · 纪实内容</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 传媒精品4 · 保留所有权利</span>
+      <span>以专业内容，助力品牌被看见</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"传媒精品4",
+  "description":"传媒精品4专注品牌影像与内容制作，提供策划、拍摄、剪辑与传播全流程服务。",
+  "url":"https://chuanmeijingpin4.example/",
+  "email":"hello@chuanmeijingpin4.example",
+  "sameAs":[],
+  "knowsAbout":["传媒精品4","品牌宣传片制作","产品短视频制作","活动纪实拍摄","纪录片制作"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"传媒精品4",
+  "url":"https://chuanmeijingpin4.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://chuanmeijingpin4.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#caseGrid .svc-card');
+  var emptyNote=document.getElementById('emptyNote');
+  var searchInput=document.getElementById('caseSearch');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=(activeFilter==='all'||card.dataset.cat===activeFilter);
+      var kw=(card.dataset.keywords||'')+' '+card.textContent;
+      var qOk=(!q||kw.toLowerCase().indexOf(q)>-1);
+      var ok=catOk&&qOk;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyNote.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      activeFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.likes,10);
+      var span=btn.querySelector('span');
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?base+1:base;
+      showToast(liked?'已点赞，感谢你的偏好反馈':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var copyLink=document.getElementById('copyLink');
+  copyLink.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
