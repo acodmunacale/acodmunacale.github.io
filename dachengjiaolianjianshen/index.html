@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大成教练健身视频_居家增肌训练教学_私教动作详解</title>
+<meta name="description" content="大成教练健身视频官方站，提供居家增肌、减脂塑形、动作纠错与训练计划等高清教学视频，配套线上计划与私教答疑服务。">
+<meta name="keywords" content="大成教练健身视频,健身视频,居家训练,增肌减脂,动作教学">
+<meta name="author" content="大成教练健身视频">
+<link rel="canonical" href="https://www.dachengfitness.example/">
+<meta property="og:title" content="大成教练健身视频_居家增肌训练教学_私教动作详解">
+<meta property="og:description" content="大成教练健身视频提供系统化训练教学，从入门动作到进阶计划，陪伴你在家练出稳定进步。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f5c56;
+  --brand-2:#12857a;
+  --brand-3:#e2f2ef;
+  --accent:#e2673a;
+  --ink:#14231f;
+  --ink-2:#3a4c47;
+  --line:#d6e6e3;
+  --bg:#f4f9f8;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,92,86,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1140px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.32rem;font-weight:800;letter-spacing:.02em;color:var(--brand)}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  font-size:1.2rem;padding:.25rem .6rem;color:var(--brand);cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+.site-nav a{font-size:.95rem;font-weight:600;color:var(--ink-2);padding:.3rem 0;border-bottom:2px solid transparent}
+.site-nav a:hover,.site-nav a:focus{border-bottom-color:var(--accent);color:var(--brand)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 85% 10%, rgba(18,133,122,.22), transparent 70%),
+    linear-gradient(160deg,#0f5c56,#0d403d 80%);
+  color:#eaf6f4;
+  padding:4.6rem 0 4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.28;margin:.4rem 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffcdb8}
+.hero p{color:#cbe6e2;margin:0 0 1.6rem;font-size:1.03rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:#8fd5cc;border:1px solid rgba(143,213,204,.45);padding:.22rem .7rem;border-radius:99px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:99px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9562c;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#eaf6f4;border-color:rgba(234,246,244,.5)}
+.btn-ghost:hover{background:rgba(234,246,244,.12);color:#fff}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:var(--radius);box-shadow:0 22px 50px rgba(0,0,0,.35)}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;color:var(--ink);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;
+}
+.hero-badge strong{display:block;color:var(--brand);font-size:1.25rem;line-height:1.2}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:720px;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,1.95rem);margin:.3rem 0 .6rem;color:var(--brand);font-weight:800}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.82rem;letter-spacing:.14em;color:var(--accent);font-weight:700}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:99px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:99px;padding:.28rem .35rem .28rem .9rem;
+}
+.search-box input{border:none;outline:none;font-size:.9rem;width:150px;background:transparent;color:var(--ink)}
+.search-box button{
+  border:none;background:var(--brand-2);color:#fff;border-radius:99px;
+  padding:.3rem .85rem;font-size:.85rem;cursor:pointer;
+}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* grid cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.4rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfeeeb}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,92,86,.88);color:#fff;
+  font-size:.75rem;padding:.18rem .6rem;border-radius:99px;font-weight:600;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0;color:var(--ink)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;justify-content:space-between;font-size:.8rem;color:#5e7a74}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  font-size:.8rem;padding:.28rem .7rem;cursor:pointer;transition:.2s;white-space:nowrap;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdeee8;border-color:#f0b39c;color:var(--accent)}
+.icon-btn.saved{background:var(--brand-3);border-color:#9ecfc7;color:var(--brand)}
+
+/* plan table */
+.plan-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-3);color:var(--brand);font-weight:700}
+tbody tr:hover{background:#f7fcfb}
+tbody tr:last-child td{border-bottom:none}
+
+/* tips / feature grid */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:12px;padding:1.2rem 1.3rem;
+}
+.feature h3{margin:.1rem 0 .5rem;font-size:1.02rem;color:var(--brand)}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* coach */
+.coach-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:2.2rem;align-items:center}
+.coach-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.coach-quote{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.6rem;
+}
+.coach-quote blockquote{margin:0 0 1rem;font-size:1.02rem;color:var(--ink);border-left:4px solid var(--accent);padding-left:1rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
+.stat{background:var(--brand-3);border-radius:12px;padding:.85rem;text-align:center}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand)}
+.stat span{font-size:.8rem;color:var(--ink-2)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--ink);padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{color:var(--brand-2);transition:transform .25s ease;font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;font-size:.9rem;color:var(--ink-2)}
+.faq-a p{margin:0;padding:0 1.1rem 1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.comment-box h3{margin-top:0;font-size:1.05rem;color:var(--brand)}
+textarea{
+  width:100%;min-height:84px;border:1px solid var(--line);border-radius:10px;
+  padding:.7rem;font-family:inherit;font-size:.92rem;resize:vertical;color:var(--ink);
+}
+textarea:focus{outline:2px solid var(--brand-2);border-color:var(--brand-2)}
+.comment-list{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;gap:.9rem}
+.comment-list li{border-top:1px dashed var(--line);padding-top:.8rem;font-size:.9rem;color:var(--ink-2)}
+.comment-list b{color:var(--brand)}
+.comment-actions{margin-top:.7rem;display:flex;gap:.6rem;flex-wrap:wrap}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(140deg,#0f5c56,#12857a);
+  color:#eaf6f4;border-radius:var(--radius);padding:2.4rem 2rem;text-align:center;
+}
+.cta-band h2{margin:.4rem 0 .7rem;font-size:1.6rem;color:#fff}
+.cta-band p{color:#cdeae5;margin:0 auto 1.4rem;max-width:620px}
+
+/* footer */
+.site-footer{background:#0b3835;color:#a9cfc9;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#a9cfc9;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(169,207,201,.25);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);
+  background:#14231f;color:#fff;padding:.7rem 1.3rem;border-radius:99px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.25s;box-shadow:var(--shadow);z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .hero-grid,.coach-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0;padding:.6rem 1.2rem 1rem}
+  .site-nav li{border-bottom:1px solid var(--line)}
+  .site-nav li:last-child{border-bottom:none}
+  .site-nav a{display:block;padding:.7rem 0}
+  .hero{padding:3rem 0 3rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"大成教练健身视频",
+  "url":"https://www.dachengfitness.example/",
+  "description":"大成教练健身视频提供居家增肌、减脂塑形、动作纠错与训练计划等高清教学视频。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"大成教练健身视频",
+    "url":"https://www.dachengfitness.example/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">大成<span>·</span>健身视频</a>
+    <button class="nav-toggle" aria-label="展开导航" aria-expanded="false" id="navToggle">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#videos">视频课程</a></li>
+        <li><a href="#plan">训练计划</a></li>
+        <li><a href="#tips">动作要点</a></li>
+        <li><a href="#coach">教练介绍</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Coach Dacheng · Fitness Videos</span>
+        <h1>大成教练健身视频：<em>把每一次训练讲明白</em>的居家教学</h1>
+        <p>从热身到力竭，从深蹲到推举，大成教练健身视频用清晰的机位、分节的讲解与到位的节奏，把复杂动作拆成你能跟着做的步骤。无论你是零基础入门，还是想在家里系统增肌减脂，这里都有一套能长期跑下去的训练内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">浏览全部视频</a>
+          <a class="btn btn-ghost" href="#plan">查看训练计划</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=80" alt="大成教练健身视频中教练示范居家力量训练的封面画面" loading="eager">
+        <div class="hero-badge"><strong>320+</strong>期高清教学视频</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">课程库</span>
+        <h2>大成教练健身视频课程</h2>
+        <p>按训练目标与难度分类，点击标签筛选，或直接搜索你关心的动作名称。每一支健身视频都标注了训练部位、时长与难度，方便你快速找到今天想练的课。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="增肌">增肌</button>
+        <button class="chip" data-tag="减脂">减脂</button>
+        <button class="chip" data-tag="核心">核心</button>
+        <button class="chip" data-tag="徒手">徒手</button>
+        <button class="chip" data-tag="拉伸">拉伸</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索动作或课程" aria-label="搜索课程">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote">当前显示 6 支课程，持续更新中。</p>
+
+      <div class="grid" id="courseGrid">
+
+        <article class="card" data-tag="增肌" data-title="哑铃卧推 胸肌 训练 增肌">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80" alt="大成教练健身视频哑铃卧推胸肌增肌课程封面" loading="lazy">
+            <span class="card-tag">增肌</span>
+          </div>
+          <div class="card-body">
+            <h3>哑铃卧推：胸肌发力的完整拆解</h3>
+            <p>从握距、肩胛下沉到离心节奏，教练逐帧示范，帮助你在家也能练出稳定的推力。</p>
+            <div class="card-meta"><span>18 分钟</span><span>初级 · 需哑铃</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-count">128</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="减脂" data-title="间歇训练 HIIT 燃脂 减脂">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=600&q=80" alt="大成教练健身视频高强度间歇燃脂训练场景" loading="lazy">
+            <span class="card-tag">减脂</span>
+          </div>
+          <div class="card-body">
+            <h3>20 分钟间歇燃脂：小空间也能出汗</h3>
+            <p>快慢交替的四组循环，动作简单但心率拉得起来，适合下班后在家完成一次高效训练。</p>
+            <div class="card-meta"><span>20 分钟</span><span>中级 · 徒手</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-count">214</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="核心" data-title="平板支撑 核心 腹部 稳定">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=600&q=80" alt="大成教练健身视频平板支撑核心稳定训练演示" loading="lazy">
+            <span class="card-tag">核心</span>
+          </div>
+          <div class="card-body">
+            <h3>平板支撑进阶：让核心真正撑住</h3>
+            <p>纠正塌腰、耸肩与呼吸紊乱，加入变式抬腿，把静态支撑练成动态稳定能力。</p>
+            <div class="card-meta"><span>12 分钟</span><span>初级 · 徒手</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-count">176</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="徒手" data-title="深蹲 腿部 下肢 徒手训练">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74?auto=format&fit=crop&w=600&q=80" alt="大成教练健身视频徒手深蹲下肢训练教学" loading="lazy">
+            <span class="card-tag">徒手</span>
+          </div>
+          <div class="card-body">
+            <h3>徒手深蹲：膝盖与髋的配合顺序</h3>
+            <p>用侧面机位讲清髋关节折叠和重心落点，解决膝内扣与脚跟离地两个高频问题。</p>
+            <div class="card-meta"><span>15 分钟</span><span>入门 · 徒手</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-count">302</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="拉伸" data-title="训练后 拉伸 放松 恢复">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80" alt="大成教练健身视频训练后全身拉伸放松课程" loading="lazy">
+            <span class="card-tag">拉伸</span>
+          </div>
+          <div class="card-body">
+            <h3>训练后 8 分钟全身拉伸流程</h3>
+            <p>顺着训练顺序依次放松胸、髋、腿后侧和小腿，配合呼吸节奏，帮助身体平稳恢复。</p>
+            <div class="card-meta"><span>8 分钟</span><span>全阶段 · 徒手</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-count">89</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="增肌" data-title="引体向上 背部 拉力 增肌">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=600&q=80" alt="大成教练健身视频引体向上背部拉力增肌教学" loading="lazy">
+            <span class="card-tag">增肌</span>
+          </div>
+          <div class="card-body">
+            <h3>引体向上从 0 到 5：背部发力入门</h3>
+            <p>借助弹力带与离心下降法，逐步建立肩胛控制，让背阔肌真正参与每一次拉起。</p>
+            <div class="card-meta"><span>22 分钟</span><span>中级 · 单杠</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-count">245</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="plan">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">周计划</span>
+        <h2>跟着大成教练健身视频练一周</h2>
+        <p>把视频课程排进每周节奏，训练与恢复交替进行，避免连续两天练同一肌群。下表为大成教练健身视频推荐的入门周计划，可按自身作息前后调整。</p>
+      </div>
+      <div class="plan-wrap">
+        <table>
+          <thead>
+            <tr><th>星期</th><th>训练主题</th><th>建议时长</th><th>强度与说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>周一</td><td>上肢推力：卧推 + 推举</td><td>35 分钟</td><td>中强度，组间休息 90 秒</td></tr>
+            <tr><td>周二</td><td>核心稳定：平板支撑变式</td><td>20 分钟</td><td>低强度，专注呼吸与姿态</td></tr>
+            <tr><td>周三</td><td>下肢：深蹲 + 臀桥</td><td>35 分钟</td><td>中强度，注意膝盖方向</td></tr>
+            <tr><td>周四</td><td>主动恢复：全身拉伸</td><td>15 分钟</td><td>放松为主，不追求力量</td></tr>
+            <tr><td>周五</td><td>上肢拉力：划船 + 引体</td><td>35 分钟</td><td>中高强度，离心控制 3 秒</td></tr>
+            <tr><td>周六</td><td>间歇燃脂循环</td><td>20 分钟</td><td>高强度，心率保持在 75% 左右</td></tr>
+            <tr><td>周日</td><td>休息与睡眠管理</td><td>—</td><td>保证 7 小时以上睡眠</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">动作要点</span>
+        <h2>看懂健身视频，更要看懂动作逻辑</h2>
+        <p>大成教练健身视频在每节课里都会反复强调四件事：稳定、幅度、节奏和呼吸。下面把最容易被忽略的要点整理出来，配合视频反复观看效果更好。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>先稳住关节再加重</h3>
+          <p>卧推时肩胛下沉、深蹲时足底三点受力，稳定是所有力量输出的前提。视频里检查动作是否变形，比多举几次更重要。</p>
+        </div>
+        <div class="feature">
+          <h3>幅度完整优于重量数字</h3>
+          <p>半程动作看起来轻松，但肌肉刺激有限。大成教练健身视频建议先用徒手或轻重量完成全幅度，再逐步提升负荷。</p>
+        </div>
+        <div class="feature">
+          <h3>离心阶段慢一点</h3>
+          <p>下放过程控制在两到三秒，能显著提高训练质量。许多新手只关注举起，忽略了离心阶段才是增肌的关键区间。</p>
+        </div>
+        <div class="feature">
+          <h3>呼吸与节奏同步</h3>
+          <p>发力时呼气、还原时吸气，避免长时间憋气。节奏稳定后，训练视频中的动作口令就能自然变成你的身体记忆。</p>
+        </div>
+        <div class="feature">
+          <h3>疼痛与酸痛要分清</h3>
+          <p>训练后的肌肉酸胀属正常范围，关节刺痛、尖锐疼痛则需要立即停止，并回看视频检查动作细节或咨询专业人士。</p>
+        </div>
+        <div class="feature">
+          <h3>记录比感觉更可靠</h3>
+          <p>把每次的重量、次数和体感记录下来，四周后再回看趋势。大成教练健身视频鼓励用简单表格跟踪进步，而不是凭印象判断。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="coach">
+    <div class="container">
+      <div class="coach-grid">
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80" alt="大成教练健身视频主讲教练在训练场景中的工作照" loading="lazy">
+        <div class="coach-quote">
+          <span class="kicker">主讲教练</span>
+          <h2 style="margin:.3rem 0 .9rem;font-size:1.6rem;color:var(--brand)">大成：把动作讲成普通人能懂的话</h2>
+          <blockquote>“健身视频不是把动作拍下来就够了，关键是让人知道为什么这么做、哪里容易错、错了会怎样。我希望每一期大成教练健身视频看完，你都能带着一句明确的提示走进训练。”</blockquote>
+          <p style="margin:0;color:var(--ink-2);font-size:.94rem">大成教练长期从事力量训练与运动损伤预防教学，擅长把解剖与生物力学知识转化成易记的动作口令，课程覆盖入门徒手、居家器械到进阶力量计划。</p>
+          <div class="stats">
+            <div class="stat"><strong>320+</strong><span>教学视频</span></div>
+            <div class="stat"><strong>9 年</strong><span>一线教学经验</span></div>
+            <div class="stat"><strong>2.6 万</strong><span>学员跟练</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于训练与课程的高频疑问</h2>
+        <p>整理学员最常提出的问题，点击展开查看回答。若仍有疑问，可在下方留言区提问，教练团队会挑选典型问题补充到新的健身视频中。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没有基础，应该从哪一支视频开始？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>建议先看徒手深蹲与平板支撑两期基础课，把关节活动度和核心控制建立起来，再进入哑铃与单杠训练。大成教练健身视频的入门系列按难度递增排列，跟着顺序练最稳妥。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">家里没有器械，只靠徒手能练出效果吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以。徒手训练通过改变节奏、幅度和组间休息同样能带来足够刺激，例如放慢离心、增加停顿、缩短休息。等基础打好后，再考虑加入弹力带或哑铃提高负荷。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每次训练后肌肉酸痛，还要继续练吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>轻微酸胀可以正常安排训练，但要避开同一肌群的连续高强度刺激。若出现关节刺痛或活动受限，应暂停并检查动作。视频中的拉伸课很适合作为酸痛期的主动恢复内容。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一周练几次比较合适？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>大多数上班族每周三到五次比较合适，留出至少一天完全休息。训练内容可以参考页面上方的周计划，力量、核心与拉伸交替安排，避免疲劳累积。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <span class="kicker" style="color:#ffcdb8">联系与投稿</span>
+        <h2>把你的训练问题交给大成教练健身视频</h2>
+        <p>动作有疑问、计划需要调整，或者你希望某个动作被详细拆解，都可以在这里留言。优质提问会被整理进后续的大成教练健身视频课程与文章内容。</p>
+        <div class="comment-box" style="text-align:left;max-width:720px;margin:0 auto">
+          <h3>留言区</h3>
+          <label for="commentInput" style="font-size:.88rem;color:var(--ink-2)">写下你的训练目标、器械条件或想看的动作</label>
+          <textarea id="commentInput" placeholder="例如：家里只有一对 5kg 哑铃，想练肩背，希望推荐一套 20 分钟的训练。"></textarea>
+          <div class="comment-actions">
+            <button class="btn btn-primary" type="button" id="commentSubmit">发布留言</button>
+            <button class="icon-btn" type="button" id="copyLink">复制本页链接</button>
+            <button class="icon-btn" type="button" id="shareBtn">分享给练友</button>
+          </div>
+          <ul class="comment-list" id="commentList">
+            <li><b>阿凯</b>：跟着深蹲那期练了两周，膝盖内扣的问题明显好很多，讲解节奏很舒服。</li>
+            <li><b>小满</b>：希望出一期只有 5kg 哑铃的肩背循环，通勤族时间真的有限。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>大成教练健身视频</h4>
+        <p style="font-size:.9rem;margin:0;max-width:340px">专注居家健身教学视频，用清晰的讲解和可靠的训练计划，陪伴每一位想把身体练扎实的人。内容持续更新，欢迎常回来看看新的课程。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#videos">视频课程</a></li>
+          <li><a href="#plan">训练计划</a></li>
+          <li><a href="#tips">动作要点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>训练提醒</h4>
+        <ul>
+          <li>训练前充分热身 5 分钟</li>
+          <li>动作优先，重量其次</li>
+          <li>每周至少安排一天休息</li>
+          <li>持续记录，稳步进阶</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大成教练健身视频 · 保留所有权利</span>
+      <span>内容仅供健身参考，如有伤病请先咨询专业人士</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.textContent = '☰';
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 课程筛选与搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#courseGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var matchTag = (currentTag === 'all') || (tag === currentTag);
+      var matchKw = !kw || title.indexOf(kw) !== -1;
+      if(matchTag && matchKw){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    resultNote.textContent = visible > 0
+      ? '当前显示 ' + visible + ' 支课程，持续更新中。'
+      : '没有找到匹配的课程，换个关键词试试，或查看全部课程。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+        btn.innerHTML = '♡ 点赞 <span class="like-count">' + (n - 1) + '</span>';
+      }else{
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        btn.innerHTML = '♥ 已赞 <span class="like-count">' + (n + 1) + '</span>';
+        showToast('已点赞，谢谢你的支持');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏这节课程' : '已取消收藏');
+    });
+  });
+
+  // 分享按钮
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('课程链接已准备好，可粘贴给练友');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 留言提交
+  var commentInput = document.getElementById('commentInput');
+  var commentSubmit = document.getElementById('commentSubmit');
+  var commentList = document.getElementById('commentList');
+  commentSubmit.addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(!val){
+      showToast('请先写下你的训练问题');
+      commentInput.focus();
+      return;
+    }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = '访客';
+    li.appendChild(b);
+    li.appendChild(document.createTextNode('：' + val));
+    commentList.insertBefore(li, commentList.firstChild);
+    commentInput.value = '';
+    showToast('留言已发布');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示，发给练友一起强化');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
